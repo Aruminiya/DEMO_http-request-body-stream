@@ -1,0 +1,76 @@
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 0 16px;
+  color: #1a1a1a;
+}
+
+h1 {
+  font-size: 1.25rem;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+input {
+  flex: 1;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  padding: 8px 16px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  background: #0f766e;
+  color: white;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.stage {
+  font-size: 12px;
+  color: #64748b;
+  min-height: 18px;
+  margin-bottom: 8px;
+}
+
+.output {
+  white-space: pre-wrap;
+  line-height: 1.6;
+  padding: 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  min-height: 120px;
+  background: #f8fafc;
+}
+
+.log {
+  margin-top: 24px;
+}
+
+.log h2 {
+  font-size: 0.95rem;
+  color: #475569;
+}
+
+.log pre {
+  font-size: 11px;
+  background: #0f172a;
+  color: #d1fae5;
+  padding: 12px;
+  border-radius: 8px;
+  max-height: 200px;
+  overflow-y: auto;
+}

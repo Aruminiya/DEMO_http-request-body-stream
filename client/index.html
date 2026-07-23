@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SSE Streaming Demo</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <h1>HTTP Request Body Stream 學習範例</h1>
+    <p>輸入訊息後送出，觀察下方文字如何「逐字」跑出來（打字機效果），而不是等全部生成完才一次顯示。</p>
+
+    <div class="row">
+      <input id="message" type="text" placeholder="輸入訊息，例如：什麼是串流？" value="什麼是串流？" />
+      <button id="send">送出</button>
+    </div>
+
+    <div class="stage" id="stage"></div>
+    <div class="output" id="output"></div>
+
+    <div class="log">
+      <h2>收到的原始 SSE 事件（由上到下）</h2>
+      <pre id="eventLog"></pre>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
